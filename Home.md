@@ -36,6 +36,7 @@ Factura
 Garantía
 
 ### Diagrama de objetos básico
+
 @startuml
 object Item {
 id
