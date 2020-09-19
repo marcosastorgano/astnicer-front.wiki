@@ -49,9 +49,7 @@ description
 object Document {
 file
 }
-
 object Expendable {
-
 }
 
 object Element{
