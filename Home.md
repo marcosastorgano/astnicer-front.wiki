@@ -91,6 +91,7 @@ Element "0..1" o-- "1" Warranty : has
 
 
 note top of Location: All items has a Location even the top Item instance (Home)
+
 @enduml
 ```
 </div>
