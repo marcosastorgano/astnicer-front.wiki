@@ -7,7 +7,7 @@ Para poder hacer crecer el sistema de manera paulatina, iremos añadiendo módul
 ## Listado de módulos
 
 1. [Módulo de alta de Localizaciones](Localizaciones.md) 
-2. [Módulo de alta de Elementos](Elementos.md) 
+2. [Módulo de Usuarios](Usuarios.md) 
 
 ## Arquitectura
 
@@ -36,7 +36,10 @@ Factura
 Garantía
 
 ### Diagrama de objetos básico
-@startuml
+
+<div hidden>
+```
+@startuml objetos
 object Item {
 id
 name
@@ -88,6 +91,7 @@ Element "0..1" o-- "1" Warranty : has
 
 note top of Location: All items has a Location even the top Item instance (Home)
 @enduml
+```
+</div>
 
-
-
+![](objetos.svg)
