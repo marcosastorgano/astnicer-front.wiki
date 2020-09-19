@@ -40,6 +40,7 @@ Garantía
 <div hidden>
 ```
 @startuml objetos
+
 object Item {
 id
 name
