@@ -6,8 +6,8 @@ Para poder hacer crecer el sistema de manera paulatina, iremos añadiendo módul
 
 ## Listado de módulos
 
-1. [Módulo de alta de Localizaciones](Localizaciones.md) 
-2. [Módulo de Usuarios](Usuarios.md) 
+1. [Módulo de alta de Localizaciones](Localizaciones) 
+2. [Módulo de Usuarios](Usuarios) 
 
 ## Arquitectura
 
