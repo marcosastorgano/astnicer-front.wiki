@@ -41,10 +41,10 @@ Tipo de objeto: listbox multivaluada
 Mostrar objetos de localizaciones hijas como checkbox "
 
 }
-adm --> UC1
-User --> UC3
-adm --> UC2
-User --> UC4
+adm-rigth-> UC1
+User-rigth-> UC3
+adm-rigth-> UC2
+User-righ-> UC4
 (UC3) <|-- (UC4)
 @enduml
 -->
