@@ -14,9 +14,7 @@ Para poder hacer crecer el sistema de manera paulatina, iremos añadiendo módul
 Partiremos de un objeto básico denominado **Item** que nos servirá para modelar cualquier elemento de la arquitectura y en el que añadiremos operaciones globales
 Todos los **Item** van a tener un nombre, una descripción y podrán tener asociada una localización **Location**.
 
-Dentro de los **Item** vamos a distinguir entre documentos **Document**  y objetos físicos a los que vamos a denominar **Property**, que sería cualquier cosa que tenga precio  y/o valor **val**.  Entendemos como valor, no sólo el precio, si no el valor intangible del propio objeto mas allá del precio.   
-
-Tanto **Item**, **Property** y **Document**  son abstracciones para agrupar propiedades comunes.
+Tanto **Item** es una abstracción  para agrupar propiedades comunes.
 
 Los objetos finales serán **QR**, **Expendable**, **Location**, **Element**, **Bill** y **Warranty**.
 
@@ -45,9 +43,6 @@ id
 name
 description
 }
-object Document {
-file
-}
 object Expendable {
 }
 
@@ -62,24 +57,20 @@ object Bill{
 object Location{
 
 }
-object Property{
-price
-val
-}
+
 
 object Warranty{
 initialDate
 finalDate
 }
 
-Item <|-- Document
-Item <|-- Property
-Property <|-- Expendable
-Property <|-- Element
-Property <|-- Location
-Document <|-- Bill
-Document <|-- Warranty
-Document <|-- QR
+Item <|-- Element
+Item <|-- Expendable
+Item <|-- Location
+Item <|-- QR 
+Item <|-- Bill
+Item <|-- Warranty
+
 Item "0..1" *-- "*" Location : is in a 
 Element "0..1" o-- "1" Bill : has
 Item "1" *-- "1" QR : has
