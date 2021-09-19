@@ -34,7 +34,7 @@ Localización padre"
 
 usecase UC4 as "Ver objetos asociados a una localización
 ==
-Listar los Items asociados a una localización
+Listar los Items asociados a cualquier localización
 --
 **Filtros opcionales**
 Tipo de objeto: listbox multivaluada
