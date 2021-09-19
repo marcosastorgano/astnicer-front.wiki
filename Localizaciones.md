@@ -1,7 +1,7 @@
 # Introducción
 En este módulo vamos a manejar la gestión de Localizaciones.
 # Casos de uso
-<!--
+```plantuml
 @startuml usercasesLoc
 left to right direction
 actor "Admin" as adm
@@ -47,6 +47,4 @@ adm-rigth-> UC2
 User-righ-> UC4
 (UC3) <|-- (UC4)
 @enduml
--->
-![](usercasesLoc.svg)
 
