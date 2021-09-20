@@ -34,51 +34,5 @@ Factura
 Garantía
 
 ### Diagrama de objetos básico
+[Diagrama de objetos](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://github.com/marcosastorgano/astnicer-front/wiki/dia_obj.iuml)
 
-```plantuml
-@startuml objetos
-
-object Item {
-id
-name
-description
-}
-object Expendable {
-}
-
-object Element{
-
-}
-
-object QR{
-}
-object Bill{
-}
-object Location{
-
-}
-
-
-object Warranty{
-initialDate
-finalDate
-}
-
-Item <|-- Element
-Item <|-- Expendable
-Item <|-- Location
-Item <|-- QR 
-Item <|-- Bill
-Item <|-- Warranty
-
-Item "0..1" *-- "*" Location : is in a 
-Element "0..1" o-- "1" Bill : has
-Item "1" *-- "1" QR : has
-Element "0..1" o-- "1" Warranty : has
-
-
-
-note top of Location: All items has a Location even the top Item instance (Home)
-
-@enduml
-```
