@@ -34,5 +34,5 @@ Factura
 Garantía
 
 ### Diagrama de objetos básico
-[Diagrama de objetos](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://github.com/marcosastorgano/astnicer-front/wiki/dia_obj.iuml)
+![Diagrama de objetos](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://github.com/marcosastorgano/astnicer-front/wiki/dia_obj.iuml)
 
